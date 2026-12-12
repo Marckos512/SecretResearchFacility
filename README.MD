@@ -1,13 +1,76 @@
-# Secret Research Facility
-COMP2400 Adventure Game. Requires .NET 8 SDK and NuGet access for tests.
+Secret Research Facility
+Project Overview
+COMP2400 – Object-Oriented Programming Capstone Project.
 
-From the repository root:
+Secret Research Facility is a C# text-based adventure game in which a special operations agent must recover an experimental prototype from an abandoned research facility following a containment breach.
 
-    dotnet restore
-    dotnet build
-    dotnet test
-    dotnet run --project Game
+Requirements
+.NET 8 SDK or a compatible newer SDK with the required .NET 8 runtime.
+Git.
+Internet access for NuGet package restoration.
+Installation and Execution
+Clone the repository:
 
-Commands: GO NORTH/SOUTH/EAST/WEST, LOOK, TAKE name, DROP name, INVENTORY, USE name [ON target], OPEN name, INTERACT name, QUIT.
+git clone https://github.com/Marckos512/SecretResearchFacility.git
+cd SecretResearchFacility
+Restore, build, test and run the project:
 
-See DEMO.MD for repeatable routes and RTM.MD for requirement evidence. Compilation and tests must be verified locally before submission. Preserve genuine incremental commits; this consolidated draft does not establish lesson history.
+dotnet restore
+dotnet build
+dotnet test
+dotnet run --project Game
+Available Commands
+Command
+
+Purpose
+
+GO NORTH/SOUTH/EAST/WEST
+
+Move between rooms
+
+LOOK
+
+Observe the current room
+
+TAKE name
+
+Collect an item
+
+DROP name
+
+Drop an item
+
+INVENTORY
+
+Display collected items
+
+USE name [ON target]
+
+Use an item
+
+OPEN name
+
+Open an object
+
+INTERACT name
+
+Interact with an object
+
+QUIT
+
+Exit the game
+
+Verification Results
+Local verification completed on December 11, 2026.
+
+Package restoration: Successful.
+Compilation: Successful.
+Automated tests: 10 passed, 0 failed.
+Game execution: Successful.
+Manual verification: Movement, inventory, item transfers, lamp functionality and darkness mechanics.
+Documentation
+DEMO.MD — Gameplay demonstration instructions.
+RTM.MD — Requirement Traceability Matrix.
+Development History
+The initial repository commit contains the consolidated game implementation. It does not establish a complete incremental lesson-by-lesson development history.
+
