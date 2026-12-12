@@ -73,4 +73,3 @@ DEMO.MD — Gameplay demonstration instructions.
 RTM.MD — Requirement Traceability Matrix.
 Development History
 The initial repository commit contains the consolidated game implementation. It does not establish a complete incremental lesson-by-lesson development history.
-
